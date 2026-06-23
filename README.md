@@ -5,6 +5,8 @@ Reads a project's files and emits a `llm_calls_*.json` spec that the agent's LLM
 ## Source
 Adapted from [GeoPilot](https://github.com/jcooley-dev/GeoPilot) by [jcooley-dev](https://github.com/jcooley-dev).
 
+Repo: https://github.com/GetBack2Basics/Spatial_Document-Crafter
+
 ## Usage
 ```bash
 python spatial_doc.py . --mode content --output llm_calls.json
@@ -60,13 +62,13 @@ cp Spatial_Document-Crafter/SKILL.md ~/.hermes/skills/gis/geospatial-documentati
 ```bash
 # Single profile
 mkdir -p ~/.hermes/profiles/<profile>/skills/gis
-curl -fsSL https://raw.githubusercontent.com/george-corea/Spatial_Document-Crafter/main/SKILL.md \
+curl -fsSL https://raw.githubusercontent.com/GetBack2Basics/Spatial_Document-Crafter/main/SKILL.md \
   -o ~/.hermes/profiles/<profile>/skills/gis/geospatial-documentation.md
 
 # All profiles
 for p in ~/.hermes/profiles/*/; do
   mkdir -p "$p/skills/gis"
-  curl -fsSL https://raw.githubusercontent.com/george-corea/Spatial_Document-Crafter/main/SKILL.md \
+  curl -fsSL https://raw.githubusercontent.com/GetBack2Basics/Spatial_Document-Crafter/main/SKILL.md \
     -o "$p/skills/gis/geospatial-documentation.md"
 done
 ```
