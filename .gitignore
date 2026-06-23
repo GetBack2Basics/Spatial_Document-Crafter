@@ -16,3 +16,7 @@ __pycache__/
 
 # Environment variables (if you add any later)
 .env
+
+# Generated outputs
+llm_calls_*.json
+outputs/
