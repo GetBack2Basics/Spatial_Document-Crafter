@@ -56,6 +56,21 @@ done
 cp Spatial_Document-Crafter/SKILL.md ~/.hermes/skills/gis/geospatial-documentation.md
 ```
 
+### Install directly from GitHub (no clone needed)
+```bash
+# Single profile
+mkdir -p ~/.hermes/profiles/<profile>/skills/gis
+curl -fsSL https://raw.githubusercontent.com/george-corea/Spatial_Document-Crafter/main/SKILL.md \
+  -o ~/.hermes/profiles/<profile>/skills/gis/geospatial-documentation.md
+
+# All profiles
+for p in ~/.hermes/profiles/*/; do
+  mkdir -p "$p/skills/gis"
+  curl -fsSL https://raw.githubusercontent.com/george-corea/Spatial_Document-Crafter/main/SKILL.md \
+    -o "$p/skills/gis/geospatial-documentation.md"
+done
+```
+
 ### Use in a Hermes session
 1. Reload skills
 ```
